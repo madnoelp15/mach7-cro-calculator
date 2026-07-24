@@ -6,6 +6,16 @@
 <title>Mach 7 Marketing — CRO Revenue Calculator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (GA4) -->
+<!-- Replace G-XXXXXXXXXX below with your real Measurement ID from analytics.google.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
 <style>
   :root{
     --ink: #0F1214;
@@ -44,6 +54,8 @@
     color:var(--muted);text-transform:uppercase;
   }
   .mark span{color:var(--lift);}
+  .logo-mark{height:28px;width:auto;display:block;}
+  .avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;border:1px solid var(--hairline);margin-bottom:16px;background:var(--panel-raised);}
 
   /* Hero */
   .hero{padding:64px 0 40px;border-bottom:1px solid var(--hairline);}
@@ -199,7 +211,8 @@
 <body>
 
 <div class="wrap topbar">
-  <div class="mark">MACH<span>7</span> MARKETING</div>
+  <img src="logo.jpg" alt="Mach 7 Marketing" class="logo-mark" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+  <div class="mark" style="display:none;">MACH<span>7</span> MARKETING</div>
   <div class="mark">CRO ROI CALCULATOR</div>
 </div>
 
@@ -397,7 +410,7 @@
   <div id="qualify-banner" style="margin-top:20px;padding:18px 22px;border-radius:var(--radius);border:1px solid var(--hairline);background:var(--panel);font-size:14px;"></div>
 </div>
 
-<div class="wrap section" style="border-bottom:none;">
+<div class="wrap section">
   <div class="section-head">
     <div class="section-title">How growth paths compare</div>
     <div class="section-note">Six months, side by side.</div>
@@ -445,10 +458,78 @@
   </table>
 </div>
 
+<div class="wrap section">
+  <div class="section-head">
+    <div class="section-title">How we work</div>
+    <div class="section-note">The framework behind every number above.</div>
+  </div>
+  <div class="metrics-grid">
+    <div class="metric-card">
+      <div class="metric-name" style="color:var(--lift);font-family:'IBM Plex Mono',monospace;">01 · Click</div>
+      <p style="font-size:13px;color:var(--text);margin:0;">Audit the full path from ad click to landing page to checkout, and find exactly where friction lives before touching spend or creative.</p>
+    </div>
+    <div class="metric-card">
+      <div class="metric-name" style="color:var(--lift);font-family:'IBM Plex Mono',monospace;">02 · Concept</div>
+      <p style="font-size:13px;color:var(--text);margin:0;">Pair the right angle, hook, and promise with the offer your audience already wants, instead of guessing at creative.</p>
+    </div>
+    <div class="metric-card">
+      <div class="metric-name" style="color:var(--lift);font-family:'IBM Plex Mono',monospace;">03 · Conversion</div>
+      <p style="font-size:13px;color:var(--text);margin:0;">Turn traffic into buyers with a landing page and funnel built around removing friction at every step.</p>
+    </div>
+    <div class="metric-card">
+      <div class="metric-name" style="color:var(--lift);font-family:'IBM Plex Mono',monospace;">04 · Cashflow</div>
+      <p style="font-size:13px;color:var(--text);margin:0;">Outcome-first reporting, On Pace / Ahead of Pace / Behind Pace, so every decision is grounded in numbers, not gut feel.</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap section" style="border-bottom:none;">
+  <div class="section-head">
+    <div class="section-title">Who you'll be working with</div>
+    <div class="section-note">A small, senior team — not a rotating cast of account managers.</div>
+  </div>
+  <div class="instruments" style="grid-template-columns:repeat(3,1fr);">
+    <div class="panel">
+      <img src="tanner.png" alt="Tanner Holt" class="avatar">
+      <div class="panel-title" style="text-transform:none;font-size:16px;color:var(--text);font-family:'Fraunces',serif;">Tanner Holt</div>
+      <div style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--lift);font-family:'IBM Plex Mono',monospace;margin-bottom:14px;">Founder &amp; CEO · CRO Architect</div>
+      <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 14px;">Tanner founded Mach 7 Marketing after 15+ years running campaigns across every category imaginable, from NYT bestsellers to Iron Man events to ecommerce brands. He designed the Click to Cashflow Compass™ and the Fuel Up Your Funnel methodology to take the guesswork out of growth.</p>
+      <div style="font-size:12px;color:var(--text);line-height:1.9;">
+        CRO Strategy &amp; Framework Design<br>
+        Client Acquisition &amp; Partnerships<br>
+        Offer Development &amp; Positioning
+      </div>
+    </div>
+    <div class="panel">
+      <img src="jack.png" alt="Jack Neave" class="avatar">
+      <div class="panel-title" style="text-transform:none;font-size:16px;color:var(--text);font-family:'Fraunces',serif;">Jack Neave</div>
+      <div style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--lift);font-family:'IBM Plex Mono',monospace;margin-bottom:14px;">Director of Client Growth · CRO Lead</div>
+      <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 14px;">Jack owns client results. As the primary point of contact for Mach 7 clients, he manages every CRO testing program from hypothesis through experiment to outcome, coordinating the full delivery team so clients get consistent execution.</p>
+      <div style="font-size:12px;color:var(--text);line-height:1.9;">
+        A/B Testing &amp; Experiment Management<br>
+        Funnel Optimization &amp; CRO Execution<br>
+        Client Relationships &amp; Retention
+      </div>
+    </div>
+    <div class="panel">
+      <img src="noel.png" alt="Noel Madera" class="avatar">
+      <div class="panel-title" style="text-transform:none;font-size:16px;color:var(--text);font-family:'Fraunces',serif;">Noel Madera</div>
+      <div style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--lift);font-family:'IBM Plex Mono',monospace;margin-bottom:14px;">Operations Coordinator</div>
+      <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin:0 0 14px;">Noel keeps the engine running, managing the internal systems, reporting, and task coordination that let the rest of the team focus on client work instead of operations.</p>
+      <div style="font-size:12px;color:var(--text);line-height:1.9;">
+        Reporting &amp; Performance Summaries<br>
+        Task Coordination &amp; Sprint Tracking<br>
+        SOPs &amp; Internal Documentation
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="wrap cta">
   <h2>See what your own numbers say.</h2>
   <p>This model runs entirely on the numbers above — adjust them any time.</p>
-  <a class="cta-button" href="https://meetings-na2.hubspot.com/tanner19/sales-call" target="_blank" rel="noopener">Book a Call Now</a>
+  <a class="cta-button" href="https://meetings-na2.hubspot.com/tanner19/sales-call" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','book_a_call_click',{event_category:'engagement',event_label:'CRO Calculator CTA'});}">Book Your Review Call</a>
+  <p style="font-size:12.5px;color:var(--muted);max-width:420px;margin:20px auto 0;">On this free 30-minute, 1:1 call, Tanner will review your calculator results and your website live, and map out exactly where your funnel is leaking revenue.</p>
   <div class="foot-mark">MACH 7 MARKETING · CRO REVENUE MODEL</div>
 </div>
 
